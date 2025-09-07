@@ -38,7 +38,7 @@ h1 {
 }
 
 .start-container {
-  position: fixed;
+  position: absolute;
   bottom: 40%;
   font-weight: bold;
   text-align: center;
@@ -48,7 +48,7 @@ h1 {
 }
 
 .howtoplay-container {
-  position: fixed;
+  position: absolute;
   bottom: 40%;
   font-weight: bold;
   text-align: center;
@@ -77,7 +77,7 @@ button:active {
 }
 
 .game-container {
-  position: fixed;
+  position: absolute;
   top: 30%;
   font-weight: bold;
   text-align: center;
