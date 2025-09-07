@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Mind</title>
+    <link rel="stylesheet" href="themind.css">
+</head>
+
+<body>
+    <!-- TITLE -->
+    <div class="title-container">
+        <h1>THE MIND</h1>
+        <!-- STATUS BAR DURING GAME -->
+        <div id="statusBar" class="status-bar">
+            <div id="levelDisplay" class="level-display hidden">
+                Level: <span class="level-value">1</span>
+                <span class="tooltip">Current level. Higher levels mean more cards!<br>Level 2: Receive a
+                    Shuriken<br>Level 3: Receive a Life<br>Level 5: Receive a Shuriken<br>Level 6: Receive a
+                    Life<br>Level 8: Receive a Shuriken<br>Level 9: Receive a Life<br>Reach level 12 to win!</span>
+            </div>
+            <div id="livesDisplay" class="lives-display hidden">
+                Lives: <span class="lives-value">3</span>
+                <span class="tooltip">Lives left. Lose a life if a card is played out of order.</span>
+            </div>
+            <div id="shurikensDisplay" class="shurikens-display hidden">
+                Shurikens: <span class="shurikens-value">1</span>
+                <span class="tooltip">Use a shuriken to discard the lowest card from both decks.</span>
+            </div>
+            <button id="useShurikenBtn" class="btn-shuriken hidden">
+                <img src="shuriken.png" alt="Shuriken" style="width: 30px; height: 30px;">
+            </button>
+        </div>
+    </div>
+
+
+    <!-- START SCREEN -->
+    <div id="startScreen" class="start-container">
+        <button id="startGame" class="button-start">Start Game</button><br>
+        <br>
+        <button id="howtoplay" class="button-start">How to Play</button>
+        <br>
+        <p id="scoreboard" style="color: white;line-height: 1.5;">Highest Level Achieved: <span id="highestLevel">1</span><br>
+        Date Achieved: <span id="highestLevelDate">-</span></p>
+    </div>
+
+    <!-- HOW TO PLAY -->
+    <div id="howtoplayScreen" class="howtoplay-container hidden">
+        <h2 style="color: white; text-shadow: 0 1px 7px white;text-transform: uppercase;">How to Play</h2>
+        <p style="color: azure;">The goal is to place the cards in ascending order — the lowest card must be played
+            first.<br><br>A deck contains cards numbered from 1 to 100. On Level 1, both you and the computer are dealt
+            1 card each. You can choose whether to play first or let the computer go. If you think the computer has the
+            lower card, you wait; if you think yours is lower, you play. With each new level, you’ll be dealt an
+            additional card, increasing the challenge.</p>
+        <br>
+        <button id="goBackBtn" class="button-start" style="font-size: medium;">Go Back</button>
+        <br>
+    </div>
+
+    <!-- GAME SCREEN -->
+    <div id="gameScreen" class="game-container hidden">
+        <p id="game-message">Press "Deal Cards" to begin!</p>
+<h3 style="color: white;">PC's Hand</h3>
+        <div class="hand hidden" id="computerHand" style="color:azure"></div>
+        
+        <div id="cardsPlayed" class="card-play-area">
+        </div>
+ <h3 style="color: white;">Your Hand</h3>
+        <div class="hand hidden" id="playerHand" style="color:azure"></div>
+
+        <div class="controls">
+            <button id="dealCardsBtn" class="btn-dealcards">Deal Cards</button>
+            <button id="nextLevel" class="btn-dealcards hidden">Next Level</button>
+            <button id="mainMenu" class="btn-dealcards hidden">Main Menu</button>
+        </div>
+    </div>
+    </div>
+
+    <script src="themind.js"></script>
+
+</body>
+
+</html>
